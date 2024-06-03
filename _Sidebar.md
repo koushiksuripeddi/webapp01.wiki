@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Home Page](Home)
 * [About](About)
 * [Commands](Commands)
 * Quick Starts
