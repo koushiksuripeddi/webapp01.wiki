@@ -1,2 +1,2 @@
-* Home
-* About
+[home] Home
+[about app] About
