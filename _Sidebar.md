@@ -1,2 +1,2 @@
 * [Home](Home)
-* [About app](About)
+* [About](About)
